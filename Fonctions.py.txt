@@ -1,0 +1,36 @@
+def moyenne(a: int, b: int) -> float:
+    """Calcule la moyenne arithmétique de deux entiers."""
+    return (a + b) / 2
+
+
+def permutation(a: int, b: int) -> tuple[int, int]:
+    """Échange et renvoie les valeurs de a et b sous forme de tuple (b, a)."""
+    a, b = b, a
+    return a, b
+
+
+def puissance(a: int, b: int) -> int | float:
+    """Calcule a élevé à la puissance b (a ** b)."""
+    return a ** b
+
+
+# Programme principal
+a = int(input("Entrez l'entier a : "))
+b = int(input("Entrez l'entier b : "))
+
+print(f"Moyenne de {a} et {b} : {moyenne(a, b)}")
+
+a_perm, b_perm = permutation(a, b)
+print(f"Après permutation : a = {a_perm}, b = {b_perm}")
+
+print(f"{a} puissance {b} : {puissance(a, b)}")
+
+import math
+
+nombre = float(input("Entrez un nombre positif : "))
+
+if nombre < 0:
+    print("Erreur : impossible de calculer la racine carrée d'un nombre négatif.")
+else:
+    racine = math.sqrt(nombre)
+    print(f"La racine carrée de {nombre} est {racine}")
